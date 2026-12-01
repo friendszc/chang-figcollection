@@ -607,5 +607,126 @@
     "boundaries": "结果来自 HILDA+ 土地覆盖数据与 BEPS 生态系统模型。研究以 1981 年土地覆盖为基准，通过比较固定和动态土地覆盖情景估计 NEP 差异。NEP 是净碳通量指标，图中的累计差值不能直接等同于全部生态系统碳储量变化或完整的土地利用排放。",
     "notes": "中文题目：新建立的森林主导了全球土地覆盖转换引起的固碳变化。2025-07-17 在线发表，Nature Communications 16, 6570。整幅 Fig. 3 来自 Springer Nature，原图未修改。© The Author(s) 2025，CC BY-NC-ND 4.0（https://creativecommons.org/licenses/by-nc-nd/4.0/）。interface 表示研究迁移用途。",
     "captionExcerpt": "Statistics of land cover conversion-induced accumulative net ecosystem productivity changes…"
+  },
+  {
+    "id": "hillside-urban-habitat-2025-fig3",
+    "title": "Extensive terrestrial biodiversity threats from global hillside urban expansion",
+    "authors": "Kaifang Shi, Yizhen Wu, Xiufeng Sun, Yuanzheng Cui, Zuoqi Chen, Lisheng Song, Fengman Fang, Weidong Cao, Jinji Ma, Chang Huang, Lei Gao, Bailang Yu, Brett A. Bryan",
+    "journal": "Nature Cities",
+    "year": 2025,
+    "doi": "10.1038/s44284-025-00316-9",
+    "articleUrl": "https://www.nature.com/articles/s44284-025-00316-9",
+    "figureUrl": "https://www.nature.com/articles/s44284-025-00316-9/figures/3",
+    "figureNumber": "Fig. 3",
+    "figureTitle": "The impacts of hillside urban expansion on natural habitats",
+    "directions": [
+      "interface"
+    ],
+    "types": [
+      "地图",
+      "柱状图",
+      "复合图",
+      "其他"
+    ],
+    "tags": [
+      "山坡城市扩张",
+      "自然生境",
+      "生境损失",
+      "景观破碎化",
+      "生物多样性热点",
+      "多尺度比较"
+    ],
+    "previewUrl": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs44284-025-00316-9/MediaObjects/44284_2025_316_Fig3_HTML.png",
+    "thumbnailUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44284-025-00316-9/MediaObjects/44284_2025_316_Fig3_HTML.png",
+    "previewAlt": "山坡城市扩张造成的生境损失与破碎化，国家及生物多样性热点尺度，完整 a–d 面板",
+    "status": "已记笔记",
+    "question": "2000–2020 年，山坡城市扩张造成的生境损失与破碎化，在国家和生物多样性热点尺度上如何分布？",
+    "composition": "a｜国家底色表示损失面积，圆点表示损失率，嵌入环图展示生境类型构成。b｜国家破碎化趋势地图，内嵌箱线图比较国家与热点的 3 km 网格分布；红点为均值。c｜热点尺度的生境类型堆叠柱与损失率双轴比较，面积轴采用对数刻度。d｜沿用 c 的热点顺序展示破碎化趋势，读图时留意向下延伸的坐标。",
+    "learning": "同一主题分别用地图定位、组成图拆分、箱线图表达分布，再将热点名单对齐到上下两行指标。双轴与对数轴压缩了量级差异，但阅读时必须区分面积、比例和破碎化。",
+    "transfer": "可借鉴为山地—平原界面森林损失与碳影响的四面板设计：分区损失地图、破碎化分布、按转换路径分解的碳损失、同序的连通性变化。统一分区顺序，让面积损失较小但生态影响较强的地区容易被识别。",
+    "boundaries": "图反映生境面积和景观格局，不直接量化物种数量下降或碳排放。破碎化比例不能读成生境面积损失率。具体指标分母、地形划分和因果解释还需核对全文方法。",
+    "notes": "中文题目：全球山坡城市扩张对陆地生物多样性的广泛威胁。2025-09-09 发表。已核对官方整图、Figure 页面图注和摘要；正文受订阅限制。interface 为研究迁移分类。保留出版社整图外链，不复制完整英文图注。"
+  },
+  {
+    "id": "asian-highland-ecological-loss-2022-fig3",
+    "title": "Human expansion into Asian highlands in the 21st Century and its effects",
+    "authors": "Chao Yang, Huizeng Liu, Qingquan Li, Xuqing Wang, Wei Ma, Cuiling Liu, Xu Fang, Yuzhi Tang, Tiezhu Shi, Qibiao Wang, Yue Xu, Jie Zhang, Xuecao Li, Gang Xu, Junyi Chen, Mo Su, Shuying Wang, Jinjing Wu, Leping Huang, Xue Li, Guofeng Wu",
+    "journal": "Nature Communications",
+    "year": 2022,
+    "doi": "10.1038/s41467-022-32648-8",
+    "articleUrl": "https://www.nature.com/articles/s41467-022-32648-8",
+    "figureUrl": "https://www.nature.com/articles/s41467-022-32648-8/figures/3",
+    "figureNumber": "Fig. 3",
+    "figureTitle": "Quantification of ecological land loss in highlands induced by human activity expansions in Asia from 2000 to 2020.",
+    "directions": [
+      "农业",
+      "interface"
+    ],
+    "types": [
+      "地图",
+      "柱状图",
+      "复合图",
+      "其他"
+    ],
+    "tags": [
+      "亚洲高地",
+      "耕地扩张",
+      "人工地表",
+      "生态用地损失",
+      "丘陵与山地",
+      "区域差异",
+      "收入分组"
+    ],
+    "previewUrl": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-022-32648-8/MediaObjects/41467_2022_32648_Fig3_HTML.png",
+    "thumbnailUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-022-32648-8/MediaObjects/41467_2022_32648_Fig3_HTML.png",
+    "previewAlt": "亚洲高地扩张引起的生态用地损失：地形底图、区域比较、地类构成与收入分组，完整 a–f 面板",
+    "status": "已记笔记",
+    "question": "亚洲高地的耕地和人工地表扩张，有多少来自生态用地？这种占用在区域、地类和收入分组间如何变化？",
+    "composition": "按实际图面阅读：a 为丘陵、山地背景上的转换分布；b 为区域占用比例与扩张类型环图；c 分别排列耕地、人工地表扩张占用生态用地的比例；d 为森林、草地、灌丛、湿地的百分比堆叠柱；e 为国家差异；f 比较两类收入组的均值。亚洲高地扩张中约 76% 来自生态用地，耕地与人工地表分别约 87% 和 35%。",
+    "learning": "把“在哪里—由什么扩张造成—损失哪类生态用地—哪些国家组更突出”串起来。空间底图、区域汇总和构成比例相互补充，适合呈现多层次土地转换。",
+    "transfer": "可将丘陵／山地改为山地／界面／平原，分别计算林地转耕地、林地转建设用地等路径；并列报告转换面积、占扩张的比例、占初始森林的比例。再用独立碳密度估算碳损失，避免用面积比例代替碳效应。",
+    "boundaries": "生态用地包含森林、草地、湿地和灌丛。这里的占用比例以扩张面积为分母，不能解释成全部初始生态用地损失了 76%。收入分组差异是描述性比较，不单独证明收入造成损失。",
+    "notes": "中文题目：21 世纪人类向亚洲高地扩张及其影响。2022-08-24 发表。已核对正文与整图；官方图注中部分面板字母对应与实际图面不一致，本笔记以图内字母为准。interface 为研究迁移用途。保留出版社整图外链。"
+  },
+  {
+    "id": "mountain-vegetation-loss-2025-fig1",
+    "title": "Global loss of mountain vegetated landscapes and its impact on biodiversity conservation",
+    "authors": "Chao Yang, Haiying Xu, Qingquan Li, Xuqing Wang, Bohui Tang, Junyi Chen, Wei Tu, Yinghui Zhang, Tiezhu Shi, Min Chen, Wei Ma, Huizeng Liu, Jonathan M. Chase",
+    "journal": "Nature Communications",
+    "year": 2025,
+    "doi": "10.1038/s41467-025-64449-0",
+    "articleUrl": "https://www.nature.com/articles/s41467-025-64449-0",
+    "figureUrl": "https://www.nature.com/articles/s41467-025-64449-0/figures/1",
+    "figureNumber": "Fig. 1",
+    "figureTitle": "Global MVL loss for the period 2000 to 2020.",
+    "directions": [
+      "农业",
+      "interface"
+    ],
+    "types": [
+      "地图",
+      "柱状图",
+      "复合图",
+      "其他"
+    ],
+    "tags": [
+      "山地植被",
+      "森林损失",
+      "农业扩张",
+      "土地利用变化",
+      "驱动归因",
+      "自然灾害",
+      "全球制图"
+    ],
+    "previewUrl": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-025-64449-0/MediaObjects/41467_2025_64449_Fig1_HTML.png",
+    "thumbnailUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-025-64449-0/MediaObjects/41467_2025_64449_Fig1_HTML.png",
+    "previewAlt": "全球山地植被景观损失的驱动、植被类型与分类型贡献，完整 a–c 面板",
+    "status": "已记笔记",
+    "question": "2000–2020 年全球山地植被损失发生在哪里，来自哪些驱动，森林、灌丛和草地的驱动构成是否相同？",
+    "composition": "a｜山地背景上的七类驱动地图，环图给出总损失约 35.65 万 km² 及各驱动份额，农业扩张占 82.8%。b｜同一空间范围改用受损植被类型着色，森林、灌丛、草地分别占 57.2%、17.5%、25.4%。c｜三组柱图分别展示每类植被内部的驱动贡献，农业扩张在森林损失中占 88.1%。",
+    "learning": "两张同范围地图分别回答“为什么损失”和“损失什么”，再用分类型柱图交叉比较；地图配嵌入统计，兼顾空间位置与总体量。应明确总体占比与类别内部占比的不同分母。",
+    "transfer": "可用于界面森林损失归因：上层按耕地扩张、建设、采伐及扰动分类，中层按原植被或碳密度等级分类，下层比较各等级内的路径贡献。碳指标可另做同结构图，与面积结果并列，而不直接复用面积百分比。",
+    "boundaries": "山地范围采用 GMBA v2.0；自然灾害损失扣除了恢复及恢复中的区域。结果依赖土地利用、灾害与遥感识别口径，不能把灾害事件总面积视为持续植被损失。此图本身不提供碳储量损失或物种灭绝量。",
+    "notes": "中文题目：全球山地植被景观损失及其对生物多样性保护的影响。2025-10-09 发表。已核对正文、官方图注与整图；interface 为迁移用途。保留出版社整图外链。"
   }
 ]
