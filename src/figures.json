@@ -728,5 +728,47 @@
     "transfer": "可用于界面森林损失归因：上层按耕地扩张、建设、采伐及扰动分类，中层按原植被或碳密度等级分类，下层比较各等级内的路径贡献。碳指标可另做同结构图，与面积结果并列，而不直接复用面积百分比。",
     "boundaries": "山地范围采用 GMBA v2.0；自然灾害损失扣除了恢复及恢复中的区域。结果依赖土地利用、灾害与遥感识别口径，不能把灾害事件总面积视为持续植被损失。此图本身不提供碳储量损失或物种灭绝量。",
     "notes": "中文题目：全球山地植被景观损失及其对生物多样性保护的影响。2025-10-09 发表。已核对正文、官方图注与整图；interface 为迁移用途。保留出版社整图外链。"
+  },
+  {
+    "id": "southeast-asia-urban-cropland-2025-fig2",
+    "title": "Impacts of urban and cropland expansions on natural habitats in Southeast Asia",
+    "authors": "Xinmin Zhang, Wenqiang Wan, Ronald C. Estoque",
+    "journal": "Nature Communications",
+    "year": 2025,
+    "doi": "10.1038/s41467-025-63384-4",
+    "articleUrl": "https://www.nature.com/articles/s41467-025-63384-4",
+    "figureUrl": "https://www.nature.com/articles/s41467-025-63384-4/figures/2",
+    "figureNumber": "Fig. 2",
+    "figureTitle": "Urban expansion and cropland expansion during 2000–2020",
+    "directions": [
+      "农业",
+      "interface"
+    ],
+    "types": [
+      "地图",
+      "柱状图",
+      "复合图",
+      "其他"
+    ],
+    "tags": [
+      "东南亚",
+      "城市扩张",
+      "耕地扩张",
+      "自然生境",
+      "土地利用变化",
+      "多尺度比较",
+      "局部放大",
+      "面积与变化率"
+    ],
+    "previewUrl": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-025-63384-4/MediaObjects/41467_2025_63384_Fig2_HTML.png",
+    "thumbnailUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-025-63384-4/MediaObjects/41467_2025_63384_Fig2_HTML.png",
+    "previewAlt": "东南亚城市与耕地扩张：区域地图、编号局部放大，以及国家、生态区和生物群系统计，完整 a–c 面板",
+    "status": "已记笔记",
+    "question": "2000–2020 年东南亚城市和耕地向哪里扩张？其面积、扩张率与自然生境面积变化，在国家、生态区和生物群系尺度上有何差异？",
+    "composition": "a｜左右分别展示城市和耕地，浅色表示 2000 年存量，红／橙色表示新增；地图内编号框与下方八个放大图一一对应。b｜城市扩张，c｜耕地扩张；每行按国家、生态区、生物群系分三列。水平条形表示扩张面积与自然生境面积变化，曲线使用上方百分比轴，面积刻度在下方；留意左右侧刻度及数量级。曲线跨越分类单元，不表示时间过程。",
+    "learning": "先用统一空间范围比较两类扩张，再用编号放大图解释局部格局，最后把总量和速率放入相同统计框架。面积大与扩张快可以同时辨认。b、c 的类别顺序并非全部一致，比较前应核对标签。",
+    "transfer": "可将三个统计尺度替换为山地／界面／平原、流域和行政区，分别展示森林转耕地与建设扩张。用固定编号连接总图和典型转换斑块，再并列报告面积、相对变化率及碳损失。若沿用双侧条形，应统一量纲并明确分母；若比较同一组地区，优先固定排序，减少视线跳转。",
+    "boundaries": "Fig. 2 是空间分布与面积统计，直接／间接生境影响另在 Fig. 3 中用模型评估。并列出现的生境变化不是对某一种扩张的独立因果归因。生境净变化、扩张量与转换来源也不能混为同一口径；图中没有直接估算碳损失。",
+    "notes": "中文题目：城市和耕地扩张对东南亚自然生境的影响。2025-09-26 发表，Nature Communications 16, 8479。已核对官方正文、Fig. 2 页面及完整原图。官方标题后附行政边界来源说明，来源为 GADM（https://www.gadm.org/）。interface 为研究迁移用途；“其他”包括分类单元上的扩张率曲线。使用出版社整图及较小预览外链，不复制完整英文图注。"
   }
 ]
