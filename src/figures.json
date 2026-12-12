@@ -770,5 +770,315 @@
     "transfer": "可将三个统计尺度替换为山地／界面／平原、流域和行政区，分别展示森林转耕地与建设扩张。用固定编号连接总图和典型转换斑块，再并列报告面积、相对变化率及碳损失。若沿用双侧条形，应统一量纲并明确分母；若比较同一组地区，优先固定排序，减少视线跳转。",
     "boundaries": "Fig. 2 是空间分布与面积统计，直接／间接生境影响另在 Fig. 3 中用模型评估。并列出现的生境变化不是对某一种扩张的独立因果归因。生境净变化、扩张量与转换来源也不能混为同一口径；图中没有直接估算碳损失。",
     "notes": "中文题目：城市和耕地扩张对东南亚自然生境的影响。2025-09-26 发表，Nature Communications 16, 8479。已核对官方正文、Fig. 2 页面及完整原图。官方标题后附行政边界来源说明，来源为 GADM（https://www.gadm.org/）。interface 为研究迁移用途；“其他”包括分类单元上的扩张率曲线。使用出版社整图及较小预览外链，不复制完整英文图注。"
+  },
+  {
+    "title": "Temporal lag in post-mining regrowth amplifies carbon loss in tropical forests during the period 2000–2023",
+    "authors": "Tingting He, Fashuai Li, Yihua Hu, He Ren, Yanling Zhao, Zhipei Sun, Jiale Chen, Yuwei Chen",
+    "journal": "Nature Communications",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-77252-2",
+    "articleUrl": "https://www.nature.com/articles/s41467-026-77252-2",
+    "directions": [
+      "interface"
+    ],
+    "status": "已记笔记",
+    "notes": "中文题目：2000–2023 年采矿后森林再生的时间滞后加剧热带森林碳损失。2026-08-31 发表，Nature Communications 17, 10357。已核对论文正文、方法、官方 Figure 页面与完整图面。interface 为研究迁移用途，原研究覆盖热带矿区，并非专门划定山地—平原界面。图像使用出版社整图外链，未复制完整英文图注。",
+    "figureTitle": "Mining-related forest loss and post-mining regrowth across the tropics.",
+    "types": [
+      "地图",
+      "柱状图",
+      "时间序列",
+      "复合图",
+      "其他"
+    ],
+    "tags": [
+      "采矿扰动",
+      "森林损失",
+      "森林再生",
+      "恢复比例",
+      "经纬度剖面",
+      "遥感时间序列"
+    ],
+    "question": "热带矿区的森林损失与再生如何分布和变化，损失较大的国家是否也有较高的恢复比例？",
+    "composition": "a｜1° 网格累计净森林损失及经纬度边缘剖面；净值为损失面积减再生面积。b｜损失最多的 15 国排序；d 沿用国家顺序，点表示累计再生／累计损失，虚线为热带平均。c、e｜年度损失和再生面积柱图，折线分别表示森林占全部植被损失、全部植被再生的比例。",
+    "learning": "在同幅图中连接空间热点、国家总量、恢复表现与年度过程。b、d 固定名单和排序，便于发现“损失大但恢复弱”；地图边缘剖面进一步概括空间集中区。",
+    "transfer": "可将国家换成山地、界面和平原内的流域或矿区分组，保持损失与恢复面板同序；同时展示新增耕地、森林清除与再生的年度过程，区分净变化和相互抵消的总变化。",
+    "boundaries": "恢复比例与 c、e 的森林占植被变化比例有不同分母。矿区及其邻近连通范围的空间关联不能完全排除其他土地利用驱动；再现森林覆盖也不等于生态功能恢复。",
+    "id": "mining-regrowth-carbon-2026-fig1",
+    "figureNumber": "Fig. 1",
+    "figureUrl": "https://www.nature.com/articles/s41467-026-77252-2/figures/1",
+    "previewUrl": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-77252-2/MediaObjects/41467_2026_77252_Fig1_HTML.png",
+    "thumbnailUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-77252-2/MediaObjects/41467_2026_77252_Fig1_HTML.png",
+    "previewAlt": "He 等，Nature Communications（2026），整幅 Fig. 1：Mining-related forest loss and post-mining regrowth across the tropics."
+  },
+  {
+    "title": "Temporal lag in post-mining regrowth amplifies carbon loss in tropical forests during the period 2000–2023",
+    "authors": "Tingting He, Fashuai Li, Yihua Hu, He Ren, Yanling Zhao, Zhipei Sun, Jiale Chen, Yuwei Chen",
+    "journal": "Nature Communications",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-77252-2",
+    "articleUrl": "https://www.nature.com/articles/s41467-026-77252-2",
+    "directions": [
+      "interface"
+    ],
+    "status": "已记笔记",
+    "notes": "中文题目：2000–2023 年采矿后森林再生的时间滞后加剧热带森林碳损失。2026-08-31 发表，Nature Communications 17, 10357。已核对论文正文、方法、官方 Figure 页面与完整图面。interface 为研究迁移用途，原研究覆盖热带矿区，并非专门划定山地—平原界面。图像使用出版社整图外链，未复制完整英文图注。",
+    "figureTitle": "Mining-related forest carbon loss and gain across the tropics.",
+    "types": [
+      "地图",
+      "时间序列",
+      "复合图"
+    ],
+    "tags": [
+      "采矿扰动",
+      "碳损失",
+      "碳增益",
+      "净碳损失",
+      "错失碳吸收",
+      "局部放大",
+      "累积曲线"
+    ],
+    "question": "矿区森林再生能抵消多少碳损失，剩余净损失集中在哪里、又如何随时间累积？",
+    "composition": "a｜累计净碳损失的 1° 网格地图和经纬度剖面；b–d 放大亚马孙、中非与东南亚。e｜在同一 Tg C 坐标轴上比较累计损失、增益及二者之差。损失约 47.5 Tg C、增益约 3.8 Tg C，净损失约 43.7 Tg C。",
+    "learning": "地图与区域放大定位碳损失热点，累计曲线显示恢复贡献为何未能缩小净损失。损失、增益与净值共用量纲，读者可以直接核对收支关系。",
+    "transfer": "可复用到界面森林转耕地或矿地的碳收支：总图标出净损失，典型流域放大展示转换斑块，底部同时画清除损失、恢复增益和净值。另列参数敏感性，区分面积识别与碳模型的不确定性。",
+    "boundaries": "按方法公式，损失包含清除的地上生物量碳及损失后错失的碳吸收，并非单纯实测排放。恢复增益来自经验生物量恢复曲线；地下生物量、土壤和死有机质未纳入，不能视为完整生态系统碳账。",
+    "id": "mining-regrowth-carbon-2026-fig2",
+    "figureNumber": "Fig. 2",
+    "figureUrl": "https://www.nature.com/articles/s41467-026-77252-2/figures/2",
+    "previewUrl": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-77252-2/MediaObjects/41467_2026_77252_Fig2_HTML.png",
+    "thumbnailUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-77252-2/MediaObjects/41467_2026_77252_Fig2_HTML.png",
+    "previewAlt": "He 等，Nature Communications（2026），整幅 Fig. 2：Mining-related forest carbon loss and gain across the tropics."
+  },
+  {
+    "title": "Temporal lag in post-mining regrowth amplifies carbon loss in tropical forests during the period 2000–2023",
+    "authors": "Tingting He, Fashuai Li, Yihua Hu, He Ren, Yanling Zhao, Zhipei Sun, Jiale Chen, Yuwei Chen",
+    "journal": "Nature Communications",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-77252-2",
+    "articleUrl": "https://www.nature.com/articles/s41467-026-77252-2",
+    "directions": [
+      "interface"
+    ],
+    "status": "已记笔记",
+    "notes": "中文题目：2000–2023 年采矿后森林再生的时间滞后加剧热带森林碳损失。2026-08-31 发表，Nature Communications 17, 10357。已核对论文正文、方法、官方 Figure 页面与完整图面。interface 为研究迁移用途，原研究覆盖热带矿区，并非专门划定山地—平原界面。图像使用出版社整图外链，未复制完整英文图注。",
+    "figureTitle": "Temporal lag in post-mining forest regrowth.",
+    "types": [
+      "柱状图",
+      "复合图",
+      "其他"
+    ],
+    "tags": [
+      "森林恢复滞后",
+      "恢复时间",
+      "地上生物量",
+      "国家基准",
+      "时间窗口",
+      "采矿扰动"
+    ],
+    "question": "已检测到森林再生的地块等待了多久，较长等待是否也出现在高生物量背景的森林中？",
+    "composition": "a｜按首次损失到首次再生的年差分组，柱形表示再生面积，环图表示各组份额，末组汇总 >10 年。b｜六国按相同年差类别绘出生物量均值点，同色虚线为国家平均；纵轴单位 Mg ha⁻¹。",
+    "learning": "面积与份额同时展示等待时间分布，再用国家基准线帮助辨认组间差异。b 是分类比较而非同一林分随年龄增长的轨迹，不应将散点连读为恢复生长曲线。",
+    "transfer": "可为界面森林扰动建立事件队列，比较林转耕、采矿、采伐后首次再生的间隔，并按扰动前碳密度分层。补画截至观测终点仍未恢复的面积及其等待时长，避免只看成功恢复样本。",
+    "boundaries": "a 的分母是已观测到的再生面积，不是全部毁林面积；较晚发生的损失可观察时间更短，未恢复地块也没有完整年差。首次再生不等于恢复原碳储量或生物多样性；b 的生物量密度不能读作恢复期碳增益。",
+    "id": "mining-regrowth-carbon-2026-fig3",
+    "figureNumber": "Fig. 3",
+    "figureUrl": "https://www.nature.com/articles/s41467-026-77252-2/figures/3",
+    "previewUrl": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-77252-2/MediaObjects/41467_2026_77252_Fig3_HTML.png",
+    "thumbnailUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-77252-2/MediaObjects/41467_2026_77252_Fig3_HTML.png",
+    "previewAlt": "He 等，Nature Communications（2026），整幅 Fig. 3：Temporal lag in post-mining forest regrowth."
+  },
+  {
+    "title": "A pervasive but uneven loss of global natural forests under multi-risk exposures",
+    "authors": "Yansheng Li, Zheng Li, David L. Skole, Zhongbin B. Li, Sergey A. Bartalev, José Marcato Junior, Stanislav Shinkarenko, Yongjun Zhang",
+    "journal": "Nature Communications",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-79743-8",
+    "articleUrl": "https://www.nature.com/articles/s41467-026-79743-8",
+    "directions": [
+      "interface"
+    ],
+    "status": "已记笔记",
+    "notes": "中文题目：多重风险暴露下全球天然林广泛而不均衡的损失。2026-11-28 在线发布，为 Article in Press（已接收、待最终编辑）版本，内容可能随正式版本调整。已核对官方 PDF 图面、图注与方法。独立 Figure 页面尚不可用，Figure 链接暂指向 PDF 对应页。图面从 PDF 单独渲染，保留全部面板和图例，去除页面正文；未重绘或改动图内内容。© The Author(s) 2026，CC BY-NC-ND 4.0：https://creativecommons.org/licenses/by-nc-nd/4.0/ 。interface 为研究迁移用途。",
+    "figureTitle": "Spatial distribution of global natural forest changes.",
+    "types": [
+      "地图",
+      "复合图",
+      "其他"
+    ],
+    "tags": [
+      "天然林",
+      "毁林",
+      "森林退化",
+      "森林扩张",
+      "森林结构",
+      "纬度梯度",
+      "局部放大"
+    ],
+    "question": "2001–2020 年天然林的毁林、结构退化和扩张集中在哪里，不同冠层结构的纬度分布有何差异？",
+    "composition": "a｜全球地图区分稳定天然林、毁林、退化与扩张，四个圆形放大图展示局部格局。b–e｜依次为闭合高林、闭合低林、开放高林、开放低林，沿纬度比较变化面积；蓝色扩张位于零线左侧，橙色毁林和黄色退化在右侧。饼图比较毁林与退化的构成；紫色方块表示毁林／扩张的比值，使用独立横轴。",
+    "learning": "用相同颜色贯穿全球空间图、纬度剖面和构成图，四种森林结构共用纬度轴，便于区分地理位置差异与结构差异。局部放大保留空间背景，剖面压缩全球信息。",
+    "transfer": "可将纬度轴改为距山地—平原界面的有符号距离，分别绘制不同冠层结构的森林损失、退化和恢复。上方地图标出界面与样区，下方统一分箱宽度和面积单位，并同时报告各分箱初始森林面积，以免把暴露面积大误读为更高损失风险。",
+    "boundaries": "天然林净减少不等于累计毁林面积，扩张可抵消部分损失。退化采用冠层覆盖和高度同时明显下降的端点判据，不能覆盖所有生态退化，也可能漏掉期间受扰后恢复的地块。饼图表示两类损失的组成，不是初始天然林的损失率。",
+    "id": "natural-forest-multirisk-2026-fig1",
+    "figureNumber": "Fig. 1",
+    "figureUrl": "https://www.nature.com/articles/s41467-026-79743-8_reference.pdf#page=3",
+    "previewUrl": "/images/s41467-026-79743-8/fig1.png",
+    "previewAlt": "Li 等（2026），Article in Press，完整 Fig. 1"
+  },
+  {
+    "title": "A pervasive but uneven loss of global natural forests under multi-risk exposures",
+    "authors": "Yansheng Li, Zheng Li, David L. Skole, Zhongbin B. Li, Sergey A. Bartalev, José Marcato Junior, Stanislav Shinkarenko, Yongjun Zhang",
+    "journal": "Nature Communications",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-79743-8",
+    "articleUrl": "https://www.nature.com/articles/s41467-026-79743-8",
+    "directions": [
+      "interface"
+    ],
+    "status": "已记笔记",
+    "notes": "中文题目：多重风险暴露下全球天然林广泛而不均衡的损失。2026-11-28 在线发布，为 Article in Press（已接收、待最终编辑）版本，内容可能随正式版本调整。已核对官方 PDF 图面、图注与方法。独立 Figure 页面尚不可用，Figure 链接暂指向 PDF 对应页。图面从 PDF 单独渲染，保留全部面板和图例，去除页面正文；未重绘或改动图内内容。© The Author(s) 2026，CC BY-NC-ND 4.0：https://creativecommons.org/licenses/by-nc-nd/4.0/ 。interface 为研究迁移用途。",
+    "figureTitle": "Global magnitude of natural forest loss under exposure to different risk factors.",
+    "types": [
+      "柱状图",
+      "复合图"
+    ],
+    "tags": [
+      "天然林",
+      "风险暴露",
+      "地上生物量",
+      "边缘距离",
+      "破碎化",
+      "火灾",
+      "干旱",
+      "森林结构"
+    ],
+    "question": "热带、温带和北方林中，不同风险暴露范围内的毁林与退化面积、地上生物量缺口以及森林结构构成有何不同？",
+    "composition": "a–c 为热带、温带、北方林；左列毁林，右列退化。四色堆叠区分闭合高林、闭合低林、开放高林、开放低林。每类风险同时呈现面积柱和带斜线的 AGB 柱，分别读取左侧 Mha 与右侧 Pg 轴。DRO 为干旱，FIR 为火，FRG 为破碎化；EP1–3 为向林内的 0–500、500–1000、1000–1500 m 距离带。HM1–3 表示转人工林、非森林用途的其他树木覆盖地、受人为改造的非树木地；HMG 为新施加的人为管理，OTH 为映射因素范围之外的损失。",
+    "learning": "三行地区与两列损失类型形成稳定比较框架，颜色表示结构，纹理区分指标。面积与生物量并列可揭示面积相近但生物量后果不同的组合；跨面板比较必须先核对量程。",
+    "transfer": "可为山地、界面和平原设置三行，毁林与退化设置两列；按边缘距离、坡度及土地转换路径分组，同时展示面积和独立估算的碳储量缺口。对重叠暴露另列交集或使用明确的互斥分类，避免重复计量。",
+    "boundaries": "风险暴露的空间重叠不是因果归因，不同风险类别可能重叠，不能直接相加。AGB 缺口以邻近稳定天然林为参照估算，并非逐像元前后实测差值，更不是碳排放；生物量与碳量需要另行换算。不同面板的轴尺度不同。",
+    "id": "natural-forest-multirisk-2026-fig2",
+    "figureNumber": "Fig. 2",
+    "figureUrl": "https://www.nature.com/articles/s41467-026-79743-8_reference.pdf#page=4",
+    "previewUrl": "/images/s41467-026-79743-8/fig2.png",
+    "previewAlt": "Li 等（2026），Article in Press，完整 Fig. 2"
+  },
+  {
+    "title": "Adopting yield-improving practices to meet maize demand in Sub-Saharan Africa without cropland expansion",
+    "authors": "Fernando Aramburu-Merlos, Fatima A. M. Tenorio, Nester Mashingaidze, Alex Sananka, Stephen Aston, Jonathan J. Ojeda, Patricio Grassini",
+    "journal": "Nature Communications",
+    "year": 2024,
+    "doi": "10.1038/s41467-024-48859-0",
+    "articleUrl": "https://www.nature.com/articles/s41467-024-48859-0",
+    "directions": [
+      "农业",
+      "interface"
+    ],
+    "status": "已记笔记",
+    "notes": "中文题目：采用增产措施，在不扩张耕地的情况下满足撒哈拉以南非洲玉米需求。2024-05-27 发表，Nature Communications 15, 4492。已核对正文、官方 Figure 页面和整图；使用出版社整图外链。interface 为研究迁移用途。",
+    "figureTitle": "Maize yield in Sub-Saharan Africa as influenced by adoption of management practices.",
+    "types": [
+      "柱状图",
+      "其他"
+    ],
+    "tags": [
+      "玉米",
+      "产量差距",
+      "管理组合",
+      "品种",
+      "氮肥",
+      "种植密度",
+      "播期",
+      "误差线"
+    ],
+    "question": "不同管理组合对应的农户产量能提高多少，与区域实际产量、试验站和潜在产量还有多大差距？",
+    "composition": "左侧矩阵列出品种 CV、氮肥 NF、密度 PD、播期 SD；右侧橙色横条为四组农户的调整均值及标准误。蓝色为 GYGA 实际与潜在产量参照，绿色为试验站产量。先读基线，再比较杂交种＋较高氮肥、进一步加密和提前播种的组合。农户组约从 1.8 提升至 4.3 t/ha，试验站和潜在产量仍更高。",
+    "learning": "用对齐的管理矩阵代替冗长组名，粗体突出变化措施；在同一产量轴上摆放现实基线、管理组合与潜力参照，误差线保留估计精度。",
+    "transfer": "可用于山地—平原界面不同管理组合的产量、收益或碳表现比较。统一每组定义，另画氮投入与温室气体代价；推算潜在节地时，明确需求、价格和土地保护假设。",
+    "boundaries": "农户组来自观察数据，混合模型调整气候区与年份，不能当作逐项追加措施的随机试验。各组和参照的数据来源不同；提高单产并不保证实际减少森林转耕。图注末组的 early PD 与播期 SD 含义不符，阅读按图面 SD 和正文。",
+    "id": "ssa-maize-management-2024-fig5",
+    "figureNumber": "Fig. 5",
+    "figureUrl": "https://www.nature.com/articles/s41467-024-48859-0/figures/5",
+    "previewUrl": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-48859-0/MediaObjects/41467_2024_48859_Fig5_HTML.png",
+    "thumbnailUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-024-48859-0/MediaObjects/41467_2024_48859_Fig5_HTML.png",
+    "previewAlt": "Aramburu-Merlos 等（2024），完整 Fig. 5"
+  },
+  {
+    "title": "Adopting yield-improving practices to meet maize demand in Sub-Saharan Africa without cropland expansion",
+    "authors": "Fernando Aramburu-Merlos, Fatima A. M. Tenorio, Nester Mashingaidze, Alex Sananka, Stephen Aston, Jonathan J. Ojeda, Patricio Grassini",
+    "journal": "Nature Communications",
+    "year": 2024,
+    "doi": "10.1038/s41467-024-48859-0",
+    "articleUrl": "https://www.nature.com/articles/s41467-024-48859-0",
+    "directions": [
+      "农业",
+      "interface"
+    ],
+    "status": "已记笔记",
+    "notes": "中文题目：采用增产措施，在不扩张耕地的情况下满足撒哈拉以南非洲玉米需求。2024-05-27 发表，Nature Communications 15, 4492。已核对正文、官方 Figure 页面和整图；使用出版社整图外链。interface 为研究迁移用途。",
+    "figureTitle": "Effect of individual crop management practices on maize yields in Sub-Saharan Africa based on a machine-learning model.",
+    "types": [
+      "复合图",
+      "其他"
+    ],
+    "tags": [
+      "玉米",
+      "SHAP",
+      "机器学习解释",
+      "管理响应",
+      "散点图",
+      "箱线图",
+      "非线性"
+    ],
+    "question": "模型预测中，哪些管理措施与产量差异有关，其响应形状和类别差异是什么？",
+    "composition": "a、b 为氮磷施用量，c 为施肥位置，d 为密度，e 为播期，f–h 为杂交种、除草和农药使用。连续变量用透明散点叠加蓝色 LOESS 曲线，分类变量用箱线图。纵轴是产量预测的 SHAP 贡献（kg/ha），不是田间产量本身。各面板量程不同，缺失数据使部分面板样本数减少。",
+    "learning": "根据变量类型选择响应散点或箱线图，统一解释指标，保留点云离散度，避免只展示一条平滑曲线。适合同时表达非线性和分类管理差异。",
+    "transfer": "可用于界面土地转换或碳损失模型的解释，将坡度、距边界距离等连续变量与转换类型等分类变量并列。配合空间分块验证，并注明模型背景样本和特征相关性。",
+    "boundaries": "SHAP 分解的是模型预测，不是措施的因果增产效应。相关特征可能分摊贡献，曲线峰值不能直接作为施肥或密度最优处方。官方图注写九项措施，但图面实际为 a–h 八个面板，本记录按图面说明。",
+    "id": "ssa-maize-management-2024-fig4",
+    "figureNumber": "Fig. 4",
+    "figureUrl": "https://www.nature.com/articles/s41467-024-48859-0/figures/4",
+    "previewUrl": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-48859-0/MediaObjects/41467_2024_48859_Fig4_HTML.png",
+    "thumbnailUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-024-48859-0/MediaObjects/41467_2024_48859_Fig4_HTML.png",
+    "previewAlt": "Aramburu-Merlos 等（2024），完整 Fig. 4"
+  },
+  {
+    "title": "Adopting yield-improving practices to meet maize demand in Sub-Saharan Africa without cropland expansion",
+    "authors": "Fernando Aramburu-Merlos, Fatima A. M. Tenorio, Nester Mashingaidze, Alex Sananka, Stephen Aston, Jonathan J. Ojeda, Patricio Grassini",
+    "journal": "Nature Communications",
+    "year": 2024,
+    "doi": "10.1038/s41467-024-48859-0",
+    "articleUrl": "https://www.nature.com/articles/s41467-024-48859-0",
+    "directions": [
+      "农业",
+      "interface"
+    ],
+    "status": "已记笔记",
+    "notes": "中文题目：采用增产措施，在不扩张耕地的情况下满足撒哈拉以南非洲玉米需求。2024-05-27 发表，Nature Communications 15, 4492。已核对正文、官方 Figure 页面和整图；使用出版社整图外链。interface 为研究迁移用途。",
+    "figureTitle": "Cereal area and maize yield trends.",
+    "types": [
+      "时间序列",
+      "复合图"
+    ],
+    "tags": [
+      "玉米",
+      "收获面积",
+      "单产趋势",
+      "撒哈拉以南非洲",
+      "跨区域比较",
+      "粮食需求"
+    ],
+    "question": "撒哈拉以南非洲玉米收获面积扩大的同时，单产增长是否跟上其他地区？",
+    "composition": "a 比较 2000–2020 年撒哈拉以南非洲玉米、高粱和小米的收获面积；b 比较该地区、东南亚和南美的玉米单产。点是年度数据，直线概括趋势，图例直接给出面积或单产的年变化率。两面板共用时期，但指标和单位不同。",
+    "learning": "用两幅简单趋势图建立研究动机：左图展示规模变化，右图展示生产率差距。颜色和点形双重编码，图例内标斜率，减少读者自行估算。",
+    "transfer": "可用于界面研究开篇，对照山地、界面和平原的耕地或收获面积与单产趋势，再引出扩张压力与增产潜力。若要关联森林损失，应单独匹配地块转换数据。",
+    "boundaries": "收获面积受复种和收获频次影响，不能直接等同于新增物理耕地面积，更不能据此判断占用了森林。趋势线是历史描述，不证明产量增长对扩张的因果作用。",
+    "id": "ssa-maize-management-2024-fig1",
+    "figureNumber": "Fig. 1",
+    "figureUrl": "https://www.nature.com/articles/s41467-024-48859-0/figures/1",
+    "previewUrl": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-48859-0/MediaObjects/41467_2024_48859_Fig1_HTML.png",
+    "thumbnailUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-024-48859-0/MediaObjects/41467_2024_48859_Fig1_HTML.png",
+    "previewAlt": "Aramburu-Merlos 等（2024），完整 Fig. 1"
   }
 ]
