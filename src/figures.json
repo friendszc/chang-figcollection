@@ -1080,5 +1080,84 @@
     "previewUrl": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-024-48859-0/MediaObjects/41467_2024_48859_Fig1_HTML.png",
     "thumbnailUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-024-48859-0/MediaObjects/41467_2024_48859_Fig1_HTML.png",
     "previewAlt": "Aramburu-Merlos 等（2024），完整 Fig. 1"
+  },
+  {
+    "title": "Overlooked deforestation from global mining activities in the 21st century",
+    "authors": "Xiaoxin Zhang, Bin Chen, Jiafu An, Chen Lin, Peng Gong",
+    "journal": "Nature Communications",
+    "year": 2026,
+    "doi": "10.1038/s41467-025-67501-1",
+    "articleUrl": "https://www.nature.com/articles/s41467-025-67501-1",
+    "directions": [
+      "interface"
+    ],
+    "status": "已记笔记",
+    "notes": "中文题目：21 世纪全球采矿活动造成的被低估的森林损失。2025-12-21 在线发表，正式卷期为 Nature Communications 17, 804 (2026)，年份按正式卷期记录。已核对正文、官方 Figure 页面及整图，使用出版社图片外链。interface 为研究迁移用途，原文并非专门研究山地—平原界面。",
+    "figureTitle": "Geographic distribution of global mining activities.",
+    "types": [
+      "地图",
+      "柱状图",
+      "复合图",
+      "其他"
+    ],
+    "tags": [
+      "采矿",
+      "全球矿区清单",
+      "未记录矿区",
+      "保护地",
+      "空间分布",
+      "遥感识别"
+    ],
+    "question": "全球矿区集中在哪里，已记录与未记录矿区的面积构成如何，又与哪些保护地类型重叠？",
+    "composition": "先读 a 的全球矿区密度热图；再看 b1–b6 六个卫星影像实例及橙色矿区边界，依次为美国砂砾矿、秘鲁铜矿、南非钻石矿、尼泊尔砖窑、缅甸金矿和印度尼西亚煤矿；c 用堆叠柱比较面积最大的 20 个国家及其他国家的已记录/未记录矿区面积；d 用饼图统计与矿区重叠的 WDPA 保护地数量及管理类别。",
+    "learning": "用全球格局—局地影像—国家构成—保护地关联串起清单的覆盖范围与生态意义。局地实例保留真实地表背景和边界，统计图用统一颜色区分数据库收录状态。",
+    "transfer": "可用于山地—平原界面的矿区、设施农业或土地转换清单展示：上方给密度与地形背景，中间选典型遥感实例，下方按地貌分区及保护地类型汇总。应分别报告面积与对象数量，明确界面划分和清单来源。",
+    "boundaries": "热图表示矿区分布密度，不是森林损失密度。未记录指未纳入研究使用的 SNL 商业矿业数据库，不等于非法采矿。d 是发生空间重叠的保护地数量，不是受损面积或因果影响强度；空间重叠本身也不能证明违法。清单包含大于 1000 m² 的矿区，整体精度为 87.37%，仍存在漏检和分类误差。",
+    "id": "global-mining-deforestation-2026-fig1",
+    "figureNumber": "Fig. 1",
+    "figureUrl": "https://www.nature.com/articles/s41467-025-67501-1/figures/1",
+    "previewUrl": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-025-67501-1/MediaObjects/41467_2025_67501_Fig1_HTML.png",
+    "thumbnailUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-025-67501-1/MediaObjects/41467_2025_67501_Fig1_HTML.png",
+    "previewAlt": "Zhang 等（2026），完整 Fig. 1"
+  },
+  {
+    "title": "Overlooked deforestation from global mining activities in the 21st century",
+    "authors": "Xiaoxin Zhang, Bin Chen, Jiafu An, Chen Lin, Peng Gong",
+    "journal": "Nature Communications",
+    "year": 2026,
+    "doi": "10.1038/s41467-025-67501-1",
+    "articleUrl": "https://www.nature.com/articles/s41467-025-67501-1",
+    "directions": [
+      "interface"
+    ],
+    "status": "已记笔记",
+    "notes": "中文题目：21 世纪全球采矿活动造成的被低估的森林损失。2025-12-21 在线发表，正式卷期为 Nature Communications 17, 804 (2026)，年份按正式卷期记录。已核对正文、官方 Figure 页面及整图，使用出版社图片外链。interface 为研究迁移用途，原文并非专门研究山地—平原界面。",
+    "figureTitle": "Deforestation from mining areas during 2001–2023.",
+    "types": [
+      "地图",
+      "柱状图",
+      "时间序列",
+      "复合图"
+    ],
+    "tags": [
+      "采矿",
+      "森林损失",
+      "碳排放",
+      "气候分区",
+      "未记录矿区",
+      "分段回归",
+      "年度变化"
+    ],
+    "question": "2001–2023 年矿区内森林损失和相关碳排放集中在哪些国家与气候带，年度损失趋势如何变化？",
+    "composition": "a 按国家着色显示累计矿区森林损失面积；b 按气候带比较已记录/未记录矿区的森林损失堆叠柱，并用右轴折线表示碳排放；c 对森林损失最多的 10 个国家及其他国家采用同样编码；d 将年度森林损失按洲堆叠，并叠加全球总量的分段线性拟合。先看空间热点，再比较分区贡献，最后读时间变化。",
+    "learning": "将空间、气候分区、国家排名和年度变化组织成一幅图。b、c 复用分类颜色与双轴编码，使面积贡献和碳排放差异可以对照；d 用组成堆叠与总量趋势结合呈现变化。",
+    "transfer": "可用于界面森林损失研究：地图呈现分区累计面积，柱图比较山地、界面和平原的土地转换及碳损失，年度图显示各区贡献和趋势转折。面积与碳指标需明确单位；双轴易误读时可改为对齐的独立面板。",
+    "boundaries": "研究估计 2001–2023 年矿区内森林损失约 19,765 km²，相关总碳排放约 0.75 Pg CO₂；这不是扣除恢复后的净碳收支。国家地图是绝对面积，不是损失率。矿区与森林损失图层叠加描述直接占地范围，不能据此量化矿区外间接影响或认定每个损失像元的单一成因。分段拟合不证明政策因果作用。正文与摘要对未记录矿区的森林损失占比表述不一致（66.52% 与 50.29%），本笔记不选用其中一个作为确定结论。",
+    "id": "global-mining-deforestation-2026-fig2",
+    "figureNumber": "Fig. 2",
+    "figureUrl": "https://www.nature.com/articles/s41467-025-67501-1/figures/2",
+    "previewUrl": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-025-67501-1/MediaObjects/41467_2025_67501_Fig2_HTML.png",
+    "thumbnailUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-025-67501-1/MediaObjects/41467_2025_67501_Fig2_HTML.png",
+    "previewAlt": "Zhang 等（2026），完整 Fig. 2"
   }
 ]
