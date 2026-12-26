@@ -259,7 +259,8 @@
       "农业",
       "interface"
     ],
-    "previewUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-018-0411-9/MediaObjects/41586_2018_411_Fig1_HTML.png",
+    "previewUrl": "/images/s41586-018-0411-9/fig1.png",
+    "thumbnailUrl": "/images/s41586-018-0411-9/fig1-thumb.png",
     "previewAlt": "Nature（2018），Fig. 1，Global land change from 1982 to 2016，整幅论文图",
     "status": "已记笔记",
     "types": [
@@ -1159,5 +1160,82 @@
     "previewUrl": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-025-67501-1/MediaObjects/41467_2025_67501_Fig2_HTML.png",
     "thumbnailUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-025-67501-1/MediaObjects/41467_2025_67501_Fig2_HTML.png",
     "previewAlt": "Zhang 等（2026），完整 Fig. 2"
+  },
+  {
+    "title": "Forest fire size amplifies postfire land surface warming",
+    "authors": "Jie Zhao, Chao Yue, Jiaming Wang, Stijn Hantson, Xianli Wang, Binbin He, Guangyao Li, Liang Wang, Hongfei Zhao, Sebastiaan Luyssaert",
+    "journal": "Nature",
+    "year": 2024,
+    "doi": "10.1038/s41586-024-07918-8",
+    "articleUrl": "https://www.nature.com/articles/s41586-024-07918-8",
+    "directions": [
+      "interface"
+    ],
+    "status": "已记笔记",
+    "notes": "中文题目：森林火灾规模放大火后地表升温。Jie Zhao 与岳超（Chao Yue）共同第一作者。已核对正文、原图及图注，使用出版社原图外链。interface 标签仅指研究迁移。",
+    "id": "fire-size-warming-2024-fig1",
+    "figureNumber": "Fig. 1",
+    "figureUrl": "https://www.nature.com/articles/s41586-024-07918-8/figures/1",
+    "previewUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-07918-8/MediaObjects/41586_2024_7918_Fig1_HTML.png",
+    "thumbnailUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-024-07918-8/MediaObjects/41586_2024_7918_Fig1_HTML.png",
+    "previewAlt": "Zhao、岳超等（2024），完整 Fig. 1",
+    "figureTitle": "Postfire surface radiometric warming in summer and its amplification by fire size.",
+    "types": [
+      "地图",
+      "时间序列",
+      "复合图"
+    ],
+    "tags": [
+      "森林火灾",
+      "规模效应",
+      "地表温度",
+      "半对数回归",
+      "三元配色",
+      "双轴折线图",
+      "岳超"
+    ],
+    "question": "单次火灾面积翻倍，火后首个夏季的地表升温会多出多少？这种差异能持续多久？",
+    "composition": "a、b 在同一北极投影上分别画年均过火面积和火后首夏温差 ΔT。c、d 在至少有 10 场火灾的 2° 网格内分别展示规模斜率 β 和 R²，黑点标记显著关系。e 用三元色表示常绿针叶、落叶针叶、落叶阔叶与混交林三个组分，透明度表示森林覆盖比例。f 以火后 1–14 年为横轴，橙线读左轴全域 β，紫线读右轴平均 ΔT（K）。",
+    "learning": "先对照 b 与 c，区分平均升温高和对面积变化敏感。再看 d 判断面积能解释多少差异。f 把两者的衰减轨迹放在一起，双轴曲线交点没有物理含义。",
+    "transfer": "在山地、过渡带和平原分别拟合 ΔT = α + β log₁₀(A)，画出斜率与拟合优度。一旦斑块面积翻倍，预测温差增加 β × 0.301。若改用碳指标，先明确响应是单位面积损失还是总损失。",
+    "boundaries": "北纬 40°–70°，84,510 场面积大于 1 km² 的火灾。全域首夏 β 约 0.44，面积翻倍对应额外升温约 0.13 K。第 14 年仍可检测到规模效应。这里比较事件尺度的平均地表温差，不能将多场火灾的温度直接相加。"
+  },
+  {
+    "title": "Forest fire size amplifies postfire land surface warming",
+    "authors": "Jie Zhao, Chao Yue, Jiaming Wang, Stijn Hantson, Xianli Wang, Binbin He, Guangyao Li, Liang Wang, Hongfei Zhao, Sebastiaan Luyssaert",
+    "journal": "Nature",
+    "year": 2024,
+    "doi": "10.1038/s41586-024-07918-8",
+    "articleUrl": "https://www.nature.com/articles/s41586-024-07918-8",
+    "directions": [
+      "interface"
+    ],
+    "status": "已记笔记",
+    "notes": "中文题目：森林火灾规模放大火后地表升温。Jie Zhao 与岳超（Chao Yue）共同第一作者。已核对正文、原图及图注，使用出版社原图外链。interface 标签仅指研究迁移。",
+    "id": "fire-size-warming-2024-fig4",
+    "figureNumber": "Fig. 4",
+    "figureUrl": "https://www.nature.com/articles/s41586-024-07918-8/figures/4",
+    "previewUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-07918-8/MediaObjects/41586_2024_7918_Fig4_HTML.png",
+    "thumbnailUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-024-07918-8/MediaObjects/41586_2024_7918_Fig4_HTML.png",
+    "previewAlt": "Zhao、岳超等（2024），完整 Fig. 4",
+    "figureTitle": "Implications of increasing fire size on future climate and fire activity.",
+    "types": [
+      "复合图",
+      "其他"
+    ],
+    "tags": [
+      "森林火灾",
+      "规模效应",
+      "等面积比较",
+      "概念图",
+      "反馈机制",
+      "森林再生",
+      "岳超"
+    ],
+    "question": "总过火面积相同，分成多场小火与集中为一场大火，可能怎样改变能量交换、森林再生和未来火险？",
+    "composition": "a 从相同的北方常绿针叶林出发，左列多场小火，右列一场大火。b 比较燃烧强度与 CO₂ 排放。c 以树木死亡、反射光、热辐射、潜热和感热箭头及温度计呈现火后过程。d 对照再生路径与火灾周期。e 延伸至邻近未燃森林、区域干热和冻土。右侧箭头将大气 CO₂、气候变化与区域火险连接至未来火灾活动。",
+    "learning": "顶端共用初始状态，左右固定比较对象，每一行只推进一个过程。读者可横看同一过程的情景差异，纵看从火灾到气候反馈的链条。",
+    "transfer": "可借鉴左右对照构图，设定相同总改造面积，比较集中清除与分散清除的边界长度、邻域影响和恢复轨迹。将观测结果与待验证路径用不同线型标出。",
+    "boundaries": "这是概念图。b、c 来自本研究报告的过程，d、e 主要综合既有文献。图中等面积情景没有直接配对实验支持，不能据此认定分割火场必然降低区域升温。"
   }
 ]
